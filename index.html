@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Summer Vacation – Speaking Practice (Front Page)</title>
+  <meta name="theme-color" content="#2563eb" />
+  <style>
+    :root{
+      --bg:#f6f7fb; --card:#ffffff; --ink:#111827; --muted:#6b7280; --brand:#2563eb;
+      --good:#16a34a; --shadow:0 8px 28px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial;
+      color:var(--ink); background:
+        radial-gradient(1200px 600px at 10% -10%, #e7f0ff 0%, transparent 60%),
+        radial-gradient(900px 500px at 110% 10%, #eaf7f1 0%, transparent 60%),
+        var(--bg);
+    }
+    header{max-width:1100px;margin:0 auto;padding:28px 16px 0}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#eef2ff;color:#3730a3;
+      border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px 48px}
+    .hero{
+      display:grid; grid-template-columns: 1fr; gap:24px; align-items:center; padding:32px 0 16px;
+    }
+    @media(min-width:900px){.hero{grid-template-columns: 1.2fr 1fr}}
+    .title{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0 12px;font-weight:900;letter-spacing:.2px}
+    .subtitle{font-size:clamp(15px,1.8vw,18px);color:var(--muted)}
+    .card{
+      background:var(--card); border-radius:20px; box-shadow:var(--shadow); padding:22px;
+    }
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{
+      appearance:none;border:0;border-radius:14px;padding:14px 18px;cursor:pointer;
+      font-weight:800;letter-spacing:.2px;display:inline-flex;align-items:center;gap:10px;
+      background:var(--brand);color:#fff; box-shadow:var(--shadow); text-decoration:none;
+    }
+    .btn.secondary{background:#e5e7eb;color:#111827}
+    .btn svg{width:20px;height:20px}
+    .pill{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .pill .dot{width:10px;height:10px;border-radius:999px}
+    .grid{display:grid;gap:16px;margin-top:18px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .feature{background:var(--card);padding:18px;border-radius:16px;box-shadow:var(--shadow);display:flex;gap:14px}
+    .feature svg{width:24px;height:24px}
+    footer{max-width:1100px;margin:24px auto 32px;padding:0 16px;color:var(--muted);font-size:12px}
+    .note{background:#fff7ed;color:#9a3412;border-left:4px solid #fb923c;padding:10px 12px;border-radius:10px}
+    .tiny{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge" aria-label="Target level">Pre-A1 • ESL • Taiwan</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1 class="title">Summer Vacation — Speaking Practice</h1>
+        <p class="subtitle">
+          點圖「聽問題」，學生口說回答 <strong>“Yes, I did.” / “No, I didn’t.”</strong>；
+          右上角畫筆可在圖片上標示。語音為 <strong>American female</strong> 優先。
+        </p>
+
+        <div class="actions">
+          <a id="startBtn" class="btn" href="#">
+            <!-- play icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            Start
+          </a>
+          <button id="testVoice" class="btn secondary" type="button" title="Try the voice">
+            <!-- speaker icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M19 5a7 7 0 0 1 0 14"></path>
+              <path d="M15 9a3 3 0 0 1 0 6"></path>
+            </svg>
+            Test Voice
+          </button>
+        </div>
+
+        <div class="pill tiny" style="margin-top:10px">
+          <span class="dot" style="background:#2563eb"></span> Single-file activity opens in this tab
+        </div>
+
+        <div class="note" style="margin-top:14px">
+          若你的活動檔名稱不同，請在本檔案最底部把 <code>activityHref</code> 改成你的檔名。
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:20px">How to play</h2>
+        <div class="grid">
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path>
+            </svg>
+            <div><strong>Tap a picture</strong><br><span class="tiny">聽到問題（美式女聲）</span></div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14"></path><path d="M12 5v14"></path>
+            </svg>
+            <div><strong>Say your answer</strong><br><span class="tiny">“Yes, I did.” / “No, I didn’t.”</span></div>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 19l7-7 3 3-10 10-10-10 3-3 7 7z"></path>
+            </svg>
+            <div><strong>Use the pen</strong><br><span class="tiny">右上角畫筆可圈選、標示與清除</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:24px">
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:20px">Teacher Tips</h2>
+        <ul style="margin:0 0 4px 18px; line-height:1.6">
+          <li>先示範 1 題，再讓學生輪流作答；強化句型的升降調。</li>
+          <li>若裝置無法發音：嘗試 <em>Chrome</em> 或 <em>Edge</em>；語音需允許瀏覽器音訊。</li>
+          <li>想離線教學：使用「單一檔」版本即可離線運作。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 ESL Speaking Practice · Front Page</footer>
+
+  <script>
+    // ====== CONFIG: change target file if needed ======
+    const activityHref = "summer_speaking_embedded_by_number.html"; // change if your file name differs
+    document.getElementById("startBtn").href = activityHref;
+
+    // ====== Optional: quick voice test (US female preferred) ======
+    let voices = [], selectedVoiceURI = null;
+    function femaleNameHint(name){ return /(Samantha|Joanna|Jenny|Aria|Allison|Kimberly|Ivy|Salli|Jessa|Sara|Megan|Olivia|Emma|Sophie|Amber|Courtney|Michelle|Zira|Jane|Ashley|Ava|Tessa|Nancy)/i.test(name) || /female|\bF\b/i.test(name); }
+    function initVoices(){
+      if(!('speechSynthesis' in window)) return;
+      voices = speechSynthesis.getVoices();
+      const scored = voices.map(v=>{
+        const isUS = /en[-_]?US/i.test(v.lang)||/US English|United States/i.test(v.name);
+        const female = femaleNameHint(v.name);
+        let s = 0; if(isUS) s+=3; if(female) s+=3; if(/Natural|Neural|Wavenet|Google|Microsoft|Samantha/i.test(v.name)) s+=1;
+        return {v,s};
+      }).sort((a,b)=>b.s-a.s);
+      selectedVoiceURI = scored[0]?.v.voiceURI || null;
+    }
+    if (typeof speechSynthesis !== "undefined") {
+      initVoices();
+      speechSynthesis.onvoiceschanged = initVoices;
+    }
+    document.getElementById("testVoice").addEventListener("click", ()=>{
+      if(!('speechSynthesis' in window)) { alert("This browser cannot speak."); return; }
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance("Welcome! Let's practice speaking.");
+      u.lang = "en-US"; u.rate = 0.96; u.pitch = 1.05;
+      const chosen = voices.find(v=>v.voiceURI===selectedVoiceURI);
+      if(chosen) u.voice = chosen;
+      speechSynthesis.speak(u);
+    });
+  </script>
+</body>
+</html>
